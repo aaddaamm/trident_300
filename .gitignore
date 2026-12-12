@@ -1,3 +1,4 @@
 .moonraker.conf.bkp
 printer-20*.cfg
 printer.cfg.before-*
+variables.cfg
